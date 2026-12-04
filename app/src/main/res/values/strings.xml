@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ConverteFácil</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_refresh">Atualizar cotações</string>
+    <string name="cd_theme">Alterar tema</string>
+    <string name="cd_swap_currencies">Inverter moedas de origem e destino</string>
+    <string name="cd_select_from_currency">Selecionar moeda de origem: %1$s</string>
+    <string name="cd_select_to_currency">Selecionar moeda de destino: %1$s</string>
+    <string name="cd_copy_result">Copiar valor convertido</string>
+    <string name="cd_copied_result">Valor copiado</string>
+    <string name="cd_favorite_currency">Favoritar %1$s</string>
+    <string name="cd_unfavorite_currency">Remover %1$s dos favoritos</string>
+    <string name="cd_clear_search">Limpar busca</string>
+    <string name="cd_backspace">Apagar último dígito</string>
+    <string name="cd_clear_input">Limpar valor</string>
+    <string name="cd_paste_input">Colar valor da área de transferência</string>
+    <string name="cd_active_input_badge">Campo ativo para digitação</string>
+
+    <!-- Main screen -->
+    <string name="label_from">Origem</string>
+    <string name="label_to">Destino</string>
+    <string name="label_rate_reference">1 %1$s = %2$s %3$s</string>
+    <string name="label_updated_at">Atualizado às %1$s</string>
+    <string name="label_offline_cached">Modo Offline • última cotação de %1$s</string>
+    <string name="label_updating">Atualizando cotação…</string>
+
+    <!-- Actions -->
+    <string name="action_clear">Limpar</string>
+    <string name="action_paste">Colar</string>
+    <string name="action_retry">Tentar novamente</string>
+    <string name="action_close">Fechar</string>
+
+    <!-- Feedback -->
+    <string name="snackbar_copied">Valor %1$s copiado!</string>
+    <string name="snackbar_paste_empty">Nenhum número válido encontrado na área de transferência</string>
+
+    <!-- Currency Picker -->
+    <string name="picker_title">Selecionar moeda</string>
+    <string name="picker_search_placeholder">Buscar moeda, código ou país</string>
+    <string name="picker_section_favorites">Favoritas</string>
+    <string name="picker_section_recents">Recentes</string>
+    <string name="picker_section_all">Todas as moedas</string>
+    <string name="picker_empty_search">Nenhuma moeda encontrada para "%1$s"</string>
+
+    <!-- Errors / Empty states -->
+    <string name="error_offline_no_cache_title">Sem conexão com a internet</string>
+    <string name="error_offline_no_cache_message">Conecte-se à internet para buscar as cotações pela primeira vez. Depois disso, você poderá converter normalmente offline.</string>
+    <string name="error_generic_load">Não foi possível atualizar a cotação agora.</string>
+
+    <!-- Theme selector -->
+    <string name="theme_dialog_title">Aparência do aplicativo</string>
+    <string name="theme_system">Padrão do sistema</string>
+    <string name="theme_light">Claro</string>
+    <string name="theme_dark">Escuro</string>
+
+    <!-- Keypad -->
+    <string name="keypad_decimal_separator">,</string>
+    <string name="keypad_double_zero">00</string>
+</resources>

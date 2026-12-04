@@ -1,0 +1,33 @@
+# Gradle & Build outputs
+.gradle/
+build/
+**/build/
+.kotlin/
+app/release/
+app/debug/
+*.apk
+*.ap_
+*.aab
+
+# Local configuration, Keystores & Secrets
+local.properties
+*.jks
+*.keystore
+*.p12
+*.pepk
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.navigation/
+captures/
+.externalNativeBuild/
+.cxx/
+*.hprof
+output-metadata.json
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+*~
